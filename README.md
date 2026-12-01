@@ -16,7 +16,7 @@ This extension adds the famous
 
 - This extension should be compatible with any Chromium based browser.
 - This extension was inspired by **[Unnecessary Inventions][UI YouTube]** and his **[Website][UI Website]**.
-- This extension is unofficial and not affiliated with MrBeast or YouTube. [MrBeastify](https://github.com/MagicJinn/MrBeastify-Youtube)
+- This extension is based on [MrBeastify](https://github.com/MagicJinn/MrBeastify-Youtube)
 
 ## Making your own
 
