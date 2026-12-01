@@ -7,7 +7,7 @@ function loadSettings() {
     chrome.storage.local.get({
         extensionIsDisabled: false,
         appearChance: 1.00,
-        flipChance: 0.25
+        flipChance: 0.50
     }, function (data) {
         document.getElementById('disableExtension').checked = !data.extensionIsDisabled;
         document.getElementById('appearChance').value = data.appearChance * 100;
